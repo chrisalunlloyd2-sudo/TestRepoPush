@@ -5,6 +5,7 @@ from models import *
 
 def main():
     # Initialize database
+    """Main (function)."""
     db = Database()
 
     # Load data models
